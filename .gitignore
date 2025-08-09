@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+*.cover
+
+# Django
+db.sqlite3
+*.sqlite3
+staticfiles/
+media/
+.env
+.env.*
+
+# Redis
+dump.rdb
+
+# Node/Frontend
+node_modules/
+dist/
+eta-frontend/node_modules/
+eta-frontend/dist/
+
+# Virtual envs
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
